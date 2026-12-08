@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moved to molecule-vr</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://yangha7.github.io/molecule-vr/">
+<script>
+// This viewer moved from /vrpymol-python/ to /molecule-vr/. Forward the
+// visitor and keep the rest of the address: the path after the old name,
+// the query (?molecule=...&add=...) and the fragment (#view=...), which
+// holds a shared view.
+(function () {
+  var oldBase = '/vrpymol-python/';
+  var path = location.pathname;
+  var rest = path.indexOf(oldBase) === 0 ? path.slice(oldBase.length) : '';
+  location.replace('https://yangha7.github.io/molecule-vr/' + rest +
+                   location.search + location.hash);
+})();
+</script>
+</head>
+<body>
+<p>This viewer has moved to
+<a href="https://yangha7.github.io/molecule-vr/">https://yangha7.github.io/molecule-vr/</a>.</p>
+</body>
+</html>
